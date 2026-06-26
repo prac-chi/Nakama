@@ -1,0 +1,29 @@
+# Ignore OS generated files
+*.swp
+._*
+%*
+
+# Ignore build artifacts
+/build
+/dist
+/temp
+/obj
+
+# Ignore IDE specific files
+.idea/*
+*.suo
+*.user
+*.workspace
+
+# Ignore node modules (if using Node)
+node_modules/
+
+# Ignore Python virtual environment (if using Python)
+venv/
+
+# Log files
+*.log
+
+# System generated files
+*.DS_Store  # macOS specific
+```
